@@ -1,0 +1,15 @@
+{
+  "name": "adctrl-skills",
+  "description": "Free Google Ads and Meta skills from AdCtrl, the ad agency inside your AI.",
+  "owner": {
+    "name": "AdCtrl",
+    "url": "https://adctrl.ai"
+  },
+  "plugins": [
+    {
+      "name": "search-term-leak",
+      "source": "./plugins/search-term-leak",
+      "description": "Finds Google Ads spend on searches that never convert and drafts negative keywords checked against your own keywords, brand and converting searches."
+    }
+  ]
+}

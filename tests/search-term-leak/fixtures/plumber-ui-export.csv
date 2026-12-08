@@ -1,0 +1,25 @@
+Search terms report
+"November 9, 2026 - December 7, 2026"
+Search term,Match type,Added/Excluded,Campaign,Ad group,Keyword,Currency code,Clicks,Impr.,Cost,Conversions
+emergency plumber,Exact match,Added,Search - Plumbing,Emergency,[emergency plumber],USD,62,410,"1,184.20",21.00
+emergency plumber near me,Phrase match,None,Search - Plumbing,Emergency,"""emergency plumber""",USD,48,355,902.55,15.00
+plumber salary,Broad match,None,Search - Plumbing,General,plumber,USD,19,240,96.40,0.00
+plumber salary per hour,Broad match,None,Search - Plumbing,General,plumber,USD,11,180,58.10,0.00
+how much does a plumber make,Broad match,None,Search - Plumbing,General,plumber,USD,9,150,47.75,0.00
+plumber jobs,Broad match,None,Search - Plumbing,General,plumber,USD,14,200,71.30,0.00
+plumbing jobs near me,Phrase match (close variant),None,Search - Plumbing,General,"""plumber near me""",USD,8,95,44.90,0.00
+plumber apprenticeship,Broad match,None,Search - Plumbing,General,plumber,USD,6,88,31.20,0.00
+how to unclog a toilet,Broad match,None,Search - Plumbing,Drains,drain cleaning,USD,22,610,88.15,0.00
+how to unclog a drain,Broad match,None,Search - Plumbing,Drains,drain cleaning,USD,17,505,64.80,0.00
+drain cleaning,Exact match,Added,Search - Plumbing,Drains,[drain cleaning],USD,30,260,512.00,9.00
+drain cleaning near me,Phrase match,None,Search - Plumbing,Drains,"""drain cleaning""",USD,12,140,205.40,3.00
+linden plumbing,Exact match,Added,Search - Brand,Brand,[linden plumbing],USD,40,90,61.00,0.00
+linden plumbing reviews,Phrase match,None,Search - Brand,Brand,"""linden plumbing""",USD,7,30,74.50,0.00
+water heater repair,Phrase match,None,Search - Plumbing,Water heaters,"""water heater repair""",USD,25,300,640.10,8.00
+water heater repair diy,Phrase match,None,Search - Plumbing,Water heaters,"""water heater repair""",USD,13,190,82.60,0.00
+free plumbing estimate,Broad match,None,Search - Plumbing,General,plumber,USD,5,60,27.30,0.00
+plumber,Broad match,Added,Search - Plumbing,General,plumber,USD,35,700,410.00,5.00
+plumber jobs,Broad match,None,Search - Plumbing,Emergency,emergency plumber,USD,3,40,12.00,0.00
+cheap plumber,Broad match,Excluded,Search - Plumbing,General,plumber,USD,4,50,18.00,0.00
+Total: Search terms,,,,,,USD,442,4783,"4,697.25",61.00
+Total: Account,,,,,,USD,460,5100,"4,840.00",63.00

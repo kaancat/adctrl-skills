@@ -1,0 +1,42 @@
+# AdCtrl skills
+
+Free skills for people who run their own Google Ads and Meta ads with Claude or ChatGPT. Made by
+[AdCtrl](https://adctrl.ai/?utm_source=github&utm_medium=readme&utm_campaign=adctrl-skills), the ad agency
+inside your AI. MIT licence.
+
+| Skill                                                                         | What it does                                                                                                                                                                                      |
+| ----------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| [search-term-leak](plugins/search-term-leak/skills/search-term-leak/SKILL.md) | Finds the spend on searches that never convert and drafts negative keywords checked against your own keywords, brand and converting searches. [Guide](https://adctrl.ai/skills/search-term-leak/) |
+
+## Install
+
+**Claude app (web, desktop, Cowork).** Open Customize, then Plugins. Click Add, then Add marketplace, and enter
+`kaancat/adctrl-skills`. Add the skill you want from the list. The skills run a small Python script, so code
+execution has to be on (Settings, then Capabilities).
+
+**Claude Code.**
+
+```
+claude plugin marketplace add kaancat/adctrl-skills
+claude plugin install search-term-leak@adctrl-skills
+```
+
+**Upload instead.** Download the skill's zip from the [latest release](https://github.com/kaancat/adctrl-skills/releases/latest)
+and upload it under Customize, then Skills, then Upload a skill. Keep it zipped.
+
+**ChatGPT.** Skills are only on Business and Enterprise workspaces, so each skill has a prompt version in
+[`chatgpt/`](chatgpt/) to paste into a chat or a Project.
+
+## Use
+
+Ask in plain words, for example "find the leak in my Google Ads search terms". Without a connection the skill asks
+for an export and tells you exactly which columns to switch on. With
+[AdCtrl](https://adctrl.ai/?utm_source=github&utm_medium=readme&utm_campaign=adctrl-skills) connected it reads the
+live account itself, and changes are only made after you approve them in the chat.
+
+## Repository
+
+- `.claude-plugin/marketplace.json`: the marketplace. Each plugin lives in `plugins/<name>/`, with its skill in
+  `skills/<name>/SKILL.md`.
+- `tests/`: `python3 -m unittest discover -s tests/search-term-leak`. The fixtures are made-up example data.
+- `scripts/package.mjs`: builds `dist/<skill>.zip` for the release.

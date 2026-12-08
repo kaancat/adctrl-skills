@@ -1,0 +1,21 @@
+search_term_view.search_term,search_term_view.status,campaign.name,ad_group.name,segments.keyword.info.text,segments.keyword.info.match_type,metrics.clicks,metrics.cost_micros,metrics.conversions
+emergency plumber,ADDED,Search - Plumbing,Emergency,emergency plumber,EXACT,62,1184200000,21.00
+emergency plumber near me,NONE,Search - Plumbing,Emergency,emergency plumber,PHRASE,48,902550000,15.00
+plumber salary,NONE,Search - Plumbing,General,plumber,BROAD,19,96400000,0.00
+plumber salary per hour,NONE,Search - Plumbing,General,plumber,BROAD,11,58100000,0.00
+how much does a plumber make,NONE,Search - Plumbing,General,plumber,BROAD,9,47750000,0.00
+plumber jobs,NONE,Search - Plumbing,General,plumber,BROAD,14,71300000,0.00
+plumbing jobs near me,NONE,Search - Plumbing,General,plumber near me,PHRASE,8,44900000,0.00
+plumber apprenticeship,NONE,Search - Plumbing,General,plumber,BROAD,6,31200000,0.00
+how to unclog a toilet,NONE,Search - Plumbing,Drains,drain cleaning,BROAD,22,88150000,0.00
+how to unclog a drain,NONE,Search - Plumbing,Drains,drain cleaning,BROAD,17,64800000,0.00
+drain cleaning,ADDED,Search - Plumbing,Drains,drain cleaning,EXACT,30,512000000,9.00
+drain cleaning near me,NONE,Search - Plumbing,Drains,drain cleaning,PHRASE,12,205400000,3.00
+linden plumbing,ADDED,Search - Brand,Brand,linden plumbing,EXACT,40,61000000,0.00
+linden plumbing reviews,NONE,Search - Brand,Brand,linden plumbing,PHRASE,7,74500000,0.00
+water heater repair,NONE,Search - Plumbing,Water heaters,water heater repair,PHRASE,25,640100000,8.00
+water heater repair diy,NONE,Search - Plumbing,Water heaters,water heater repair,PHRASE,13,82600000,0.00
+free plumbing estimate,NONE,Search - Plumbing,General,plumber,BROAD,5,27300000,0.00
+plumber,ADDED,Search - Plumbing,General,plumber,BROAD,35,410000000,5.00
+plumber jobs,NONE,Search - Plumbing,Emergency,emergency plumber,BROAD,3,12000000,0.00
+cheap plumber,EXCLUDED,Search - Plumbing,General,plumber,BROAD,4,18000000,0.00

@@ -1,0 +1,18 @@
+{
+  "name": "search-term-leak",
+  "version": "1.0.0",
+  "description": "Finds Google Ads spend on searches that never convert and drafts negative keywords checked against your own keywords, brand and converting searches.",
+  "author": {
+    "name": "AdCtrl",
+    "url": "https://adctrl.ai"
+  },
+  "homepage": "https://adctrl.ai/skills/search-term-leak/",
+  "repository": "https://github.com/kaancat/adctrl-skills",
+  "license": "MIT",
+  "keywords": [
+    "google-ads",
+    "negative-keywords",
+    "search-terms",
+    "ppc"
+  ]
+}

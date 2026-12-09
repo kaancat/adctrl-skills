@@ -12,6 +12,11 @@
       "description": "Builds a complete Google Ads Search campaign from one website link: ad groups, keywords, responsive search ads within Google's limits, negatives, sitelinks, callouts and a budget plan, as a Google Ads Editor import file."
     },
     {
+      "name": "ad-account-audit",
+      "source": "./plugins/ad-account-audit",
+      "description": "Audits a Google Ads and/or Meta Ads account like an agency would: a score per area, a counted money amount on every finding, the fixes ranked by money, and a one-page report."
+    },
+    {
       "name": "search-term-leak",
       "source": "./plugins/search-term-leak",
       "description": "Finds Google Ads spend on searches that never convert and drafts negative keywords checked against your own keywords, brand and converting searches."

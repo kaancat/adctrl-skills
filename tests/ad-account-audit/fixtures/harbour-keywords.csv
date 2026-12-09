@@ -1,0 +1,23 @@
+Search keyword report
+"September 9, 2026 - December 7, 2026"
+Keyword status,Keyword,Match type,Campaign,Ad group,Status,Quality Score,Currency code,Clicks,Impr.,Cost,Conversions
+Enabled,harbour dental,Exact match,Search - Brand,Brand,Eligible,10,USD,300,"1,500",320.10,35.00
+Enabled,harbour dental clinic,Phrase match,Search - Brand,Brand,Eligible,9,USD,80,450,92.20,6.00
+Enabled,dental implants,Broad match,Search - Implants,Implants,Eligible,5,USD,290,"4,100","2,410.00",8.00
+Enabled,dental implant cost,Phrase match,Search - Implants,Implants,Eligible,6,USD,140,"1,800","1,120.00",7.00
+Enabled,tooth implant,Broad match,Search - Implants,Implants,Eligible,4,USD,95,"1,500",690.00,0.00
+Enabled,implant dentist near me,Phrase match,Search - Implants,Implants,Eligible,7,USD,60,700,480.00,3.00
+Enabled,all on 4 implants,Broad match,Search - Implants,Implants,Eligible,3,USD,25,600,160.00,0.00
+Enabled,emergency dentist,Exact match,Search - Emergency Dentist,Emergency,Eligible,8,USD,410,"2,600","1,690.25",31.00
+Enabled,emergency dentist near me,Phrase match,Search - Emergency Dentist,Emergency,Eligible,8,USD,230,"1,500","1,005.75",17.00
+Enabled,same day dentist,Broad match,Search - Emergency Dentist,Emergency,Eligible,6,USD,62,900,244.50,1.00
+Enabled,invisalign,Broad match,Search - Invisalign,Invisalign,Eligible,5,USD,150,"3,000","1,190.40",0.00
+Enabled,invisalign cost,Phrase match,Search - Invisalign,Invisalign,Eligible,6,USD,70,900,512.80,0.00
+Enabled,clear aligners,Broad match,Search - Invisalign,Invisalign,Eligible,4,USD,20,400,112.00,0.00
+Enabled,invisalign for teens,Exact match,Search - Invisalign,Invisalign,Eligible,--,USD,0,0,0.00,0.00
+Enabled,dentist,Broad match,Search - General Dentistry,General Dentistry,Eligible,6,USD,260,"5,200","1,030.00",12.00
+Enabled,dentist near me,Phrase match,Search - General Dentistry,General Dentistry,Eligible,7,USD,150,"1,900",640.00,11.00
+Enabled,dental checkup,Phrase match,Search - General Dentistry,General Dentistry,Eligible,7,USD,70,800,300.00,3.00
+Enabled,teeth cleaning,Exact match,Search - General Dentistry,Cleaning,Eligible,7,USD,35,300,150.00,0.00
+Enabled,dentist near me,Phrase match,Search - General Dentistry,Cleaning,Eligible,7,USD,0,40,0.00,0.00
+Total: Keywords,,,,,,,,"2,447","28,190","12,148.00",134.00

@@ -1,0 +1,7 @@
+campaign.name,campaign.status,campaign.advertising_channel_type,campaign.bidding_strategy_type,campaign.target_cpa.target_cpa_micros,campaign_budget.amount_micros,customer.currency_code,metrics.clicks,metrics.impressions,metrics.cost_micros,metrics.conversions,metrics.search_budget_lost_impression_share,metrics.search_impression_share
+Search - Brand,ENABLED,SEARCH,TARGET_IMPRESSION_SHARE,0,10000000,USD,380,1950,412300000,41.0,0.0,0.921
+Search - Implants,ENABLED,SEARCH,MAXIMIZE_CONVERSIONS,0,60000000,USD,610,8700,4860000000,18.0,0.0,0.413
+Search - Emergency Dentist,ENABLED,SEARCH,TARGET_CPA,55000000,35000000,USD,702,5000,2940500000,49.0,0.382,0.479
+Search - Invisalign,ENABLED,SEARCH,MAXIMIZE_CONVERSIONS,0,25000000,USD,240,4300,1815200000,0.0,0.124,0.35
+Search - General Dentistry,ENABLED,SEARCH,TARGET_SPEND,0,25000000,USD,515,8240,2120000000,26.0,0.0,0.526
+Performance Max - Whitening,ENABLED,PERFORMANCE_MAX,MAXIMIZE_CONVERSIONS,0,16000000,USD,330,21400,1402000000,7.0,,

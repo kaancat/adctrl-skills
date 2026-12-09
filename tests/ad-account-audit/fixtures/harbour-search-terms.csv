@@ -1,0 +1,24 @@
+Search terms report
+"September 9, 2026 - December 7, 2026"
+Search term,Match type,Added/Excluded,Campaign,Ad group,Keyword,Currency code,Clicks,Impr.,Cost,Conversions
+harbour dental,Exact match,Added,Search - Brand,Brand,harbour dental,USD,250,"1,200",268.40,31.00
+emergency dentist,Exact match,Added,Search - Emergency Dentist,Emergency,emergency dentist,USD,300,"1,900","1,240.00",24.00
+emergency dentist near me,Phrase match,None,Search - Emergency Dentist,Emergency,emergency dentist near me,USD,180,"1,100",790.20,14.00
+dental implants cost,Phrase match,None,Search - Implants,Implants,dental implant cost,USD,90,"1,200",720.00,5.00
+dental implants,Broad match,None,Search - Implants,Implants,dental implants,USD,120,"1,600","1,010.00",5.00
+dental implant jobs,Broad match,None,Search - Implants,Implants,dental implants,USD,18,300,151.20,0.00
+dental assistant jobs,Broad match,None,Search - General Dentistry,General Dentistry,dentist,USD,22,400,96.80,0.00
+dentist jobs near me,Phrase match,None,Search - General Dentistry,General Dentistry,dentist near me,USD,15,250,66.00,0.00
+free dental implants,Broad match,None,Search - Implants,Implants,dental implants,USD,30,500,247.50,0.00
+free dentist,Broad match,None,Search - General Dentistry,General Dentistry,dentist,USD,25,450,110.00,0.00
+how to fix a chipped tooth at home,Broad match,None,Search - Emergency Dentist,Emergency,same day dentist,USD,20,350,78.00,0.00
+invisalign,Broad match,Added,Search - Invisalign,Invisalign,invisalign,USD,80,"1,500",640.00,0.00
+invisalign vs braces,Broad match,None,Search - Invisalign,Invisalign,invisalign,USD,25,400,198.40,0.00
+dentist near me,Phrase match,Added,Search - General Dentistry,General Dentistry,dentist near me,USD,110,"1,300",470.00,9.00
+tooth implant price turkey,Broad match,None,Search - Implants,Implants,tooth implant,USD,40,600,288.00,0.00
+dental checkup,Phrase match,Added,Search - General Dentistry,General Dentistry,dental checkup,USD,40,500,171.00,2.00
+same day dentist,Broad match,Added,Search - Emergency Dentist,Emergency,same day dentist,USD,22,300,88.00,1.00
+dental implant jobs,Broad match,None,Search - General Dentistry,General Dentistry,dentist,USD,4,80,17.60,0.00
+dentist salary,Broad match,Excluded,Search - General Dentistry,General Dentistry,dentist,USD,8,120,35.00,0.00
+Total: Search terms,,,,,,,,,"6,686.10",
+Total: Account,,,,,,,,,"13,550.00",

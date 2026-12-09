@@ -7,6 +7,7 @@ inside your AI. MIT licence.
 | Skill                                                                         | What it does                                                                                                                                                                                      |
 | ----------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
 | [campaign-from-link](plugins/campaign-from-link/skills/campaign-from-link/SKILL.md) | Paste a website and get a complete Google Ads Search campaign: ad groups, keywords, ads held to Google's limits, negatives, sitelinks and a budget, as a Google Ads Editor file. [Guide](https://adctrl.ai/skills/campaign-from-link/) |
+| [ad-account-audit](plugins/ad-account-audit/skills/ad-account-audit/SKILL.md) | Audits Google Ads and Meta Ads exports like an agency would: a score per area, a counted money amount on every finding, the fixes ranked by money, and a one-page report. [Guide](https://adctrl.ai/skills/ad-account-audit/) |
 | [search-term-leak](plugins/search-term-leak/skills/search-term-leak/SKILL.md) | Finds the spend on searches that never convert and drafts negative keywords checked against your own keywords, brand and converting searches. [Guide](https://adctrl.ai/skills/search-term-leak/) |
 
 ## Install

@@ -1,0 +1,20 @@
+campaign.name,ad_group.name,ad_group_criterion.keyword.text,ad_group_criterion.keyword.match_type,ad_group_criterion.status,ad_group_criterion.quality_info.quality_score,metrics.clicks,metrics.impressions,metrics.cost_micros,metrics.conversions
+Search - Brand,Brand,harbour dental,EXACT,ENABLED,10,300,1500,320100000,35.0
+Search - Brand,Brand,harbour dental clinic,PHRASE,ENABLED,9,80,450,92200000,6.0
+Search - Implants,Implants,dental implants,BROAD,ENABLED,5,290,4100,2410000000,8.0
+Search - Implants,Implants,dental implant cost,PHRASE,ENABLED,6,140,1800,1120000000,7.0
+Search - Implants,Implants,tooth implant,BROAD,ENABLED,4,95,1500,690000000,0.0
+Search - Implants,Implants,implant dentist near me,PHRASE,ENABLED,7,60,700,480000000,3.0
+Search - Implants,Implants,all on 4 implants,BROAD,ENABLED,3,25,600,160000000,0.0
+Search - Emergency Dentist,Emergency,emergency dentist,EXACT,ENABLED,8,410,2600,1690250000,31.0
+Search - Emergency Dentist,Emergency,emergency dentist near me,PHRASE,ENABLED,8,230,1500,1005750000,17.0
+Search - Emergency Dentist,Emergency,same day dentist,BROAD,ENABLED,6,62,900,244500000,1.0
+Search - Invisalign,Invisalign,invisalign,BROAD,ENABLED,5,150,3000,1190400000,0.0
+Search - Invisalign,Invisalign,invisalign cost,PHRASE,ENABLED,6,70,900,512800000,0.0
+Search - Invisalign,Invisalign,clear aligners,BROAD,ENABLED,4,20,400,112000000,0.0
+Search - Invisalign,Invisalign,invisalign for teens,EXACT,ENABLED,,0,0,0,0.0
+Search - General Dentistry,General Dentistry,dentist,BROAD,ENABLED,6,260,5200,1030000000,12.0
+Search - General Dentistry,General Dentistry,dentist near me,PHRASE,ENABLED,7,150,1900,640000000,11.0
+Search - General Dentistry,General Dentistry,dental checkup,PHRASE,ENABLED,7,70,800,300000000,3.0
+Search - General Dentistry,Cleaning,teeth cleaning,EXACT,ENABLED,7,35,300,150000000,0.0
+Search - General Dentistry,Cleaning,dentist near me,PHRASE,ENABLED,7,0,40,0,0.0

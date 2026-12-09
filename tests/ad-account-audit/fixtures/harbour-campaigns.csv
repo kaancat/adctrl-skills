@@ -1,0 +1,11 @@
+Campaign report
+"September 9, 2026 - December 7, 2026"
+Campaign status,Campaign,Campaign type,Budget,Budget type,Bid strategy type,Target CPA,Currency code,Clicks,Impr.,Cost,Conversions,Cost / conv.,Search lost IS (budget),Search impr. share
+Enabled,Search - Brand,Search,10.00,Daily,Target impression share,--,USD,380,"1,950",412.30,41.00,10.06,< 10%,92.10%
+Enabled,Search - Implants,Search,60.00,Daily,Maximize conversions,--,USD,610,"8,700","4,860.00",18.00,270.00,< 10%,41.30%
+Enabled,Search - Emergency Dentist,Search,35.00,Daily,Target CPA,55.00,USD,702,"5,000","2,940.50",49.00,60.01,38.20%,47.90%
+Enabled,Search - Invisalign,Search,25.00,Daily,Maximize conversions,--,USD,240,"4,300","1,815.20",0.00,0,12.40%,35.00%
+Enabled,Search - General Dentistry,Search,25.00,Daily,Maximize clicks,--,USD,515,"8,240","2,120.00",26.00,81.54,< 10%,52.60%
+Enabled,Performance Max - Whitening,Performance Max,16.00,Daily,Maximize conversions,--,USD,330,"21,400","1,402.00",7.00,200.29,--,--
+Total: Campaigns,,,,,,,,"2,777","49,590","13,550.00",141.00,96.10,,
+Total: Account,,,,,,,,"2,777","49,590","13,550.00",141.00,96.10,,

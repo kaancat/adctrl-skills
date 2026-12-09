@@ -1,0 +1,19 @@
+{
+  "name": "ad-account-audit",
+  "version": "1.0.0",
+  "description": "Audits a Google Ads and/or Meta Ads account from its exports or the live account: scores six areas, puts a counted money amount on every finding, ranks the fixes by money and writes a one-page report.",
+  "author": {
+    "name": "AdCtrl",
+    "url": "https://adctrl.ai"
+  },
+  "homepage": "https://adctrl.ai/skills/ad-account-audit/",
+  "repository": "https://github.com/kaancat/adctrl-skills",
+  "license": "MIT",
+  "keywords": [
+    "google-ads",
+    "meta-ads",
+    "audit",
+    "ppc",
+    "wasted-spend"
+  ]
+}

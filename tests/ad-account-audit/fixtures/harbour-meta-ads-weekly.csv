@@ -1,0 +1,33 @@
+Reporting starts,Reporting ends,Campaign name,Ad set name,Ad name,Ad delivery,Attribution setting,Results,Result indicator,Reach,Frequency,Impressions,Cost per result,Amount spent (USD),Link clicks,CTR (link click-through rate)
+2026-11-09,2026-11-15,Leads - Implants consult,Implants - 35-65 - 10km,Video - patient story,active,7-day click or 1-day view,4,actions:onsite_conversion.lead_grouped,4000,1.500000,6000,30.000000,120.00,90,1.500000
+2026-11-09,2026-11-15,Leads - Implants consult,Implants - 35-65 - 10km,Image - before after,active,7-day click or 1-day view,2,actions:onsite_conversion.lead_grouped,3500,1.428571,5000,40.000000,80.00,20,0.400000
+2026-11-09,2026-11-15,Leads - Implants consult,Implants - Advantage+ audience,Video - patient story,active,7-day click or 1-day view,3,actions:onsite_conversion.lead_grouped,7000,1.285714,9000,50.000000,150.00,110,1.222222
+2026-11-09,2026-11-15,Leads - Implants consult,Implants - Advantage+ audience,Carousel - prices,active,7-day click or 1-day view,,,2500,1.200000,3000,,50.00,30,1.000000
+2026-11-09,2026-11-15,Leads - Whitening offer,Whitening - retarget site visitors,Image - whitening offer,active,7-day click or 1-day view,6,actions:offsite_conversion.fb_pixel_lead,1200,2.500000,3000,16.666667,100.00,60,2.000000
+2026-11-09,2026-11-15,Leads - Whitening offer,Whitening - lookalike 1%,Image - whitening offer,active,7-day click or 1-day view,,,3500,1.142857,4000,,70.00,20,0.500000
+2026-11-09,2026-11-15,Leads - Whitening offer,Whitening - lookalike 1%,Reel - dentist explains,active,7-day click or 1-day view,,,2600,1.153846,3000,,50.00,15,0.500000
+2026-11-09,2026-11-15,Traffic - Blog,Blog - broad,Link - 5 signs you need a checkup,active,7-day click or 1-day view,300,actions:link_click,15000,1.333333,20000,0.200000,60.00,300,1.500000
+2026-11-16,2026-11-22,Leads - Implants consult,Implants - 35-65 - 10km,Video - patient story,active,7-day click or 1-day view,5,actions:onsite_conversion.lead_grouped,4000,1.500000,6000,26.000000,130.00,95,1.583333
+2026-11-16,2026-11-22,Leads - Implants consult,Implants - 35-65 - 10km,Image - before after,active,7-day click or 1-day view,2,actions:onsite_conversion.lead_grouped,3500,1.428571,5000,35.000000,70.00,20,0.400000
+2026-11-16,2026-11-22,Leads - Implants consult,Implants - Advantage+ audience,Video - patient story,active,7-day click or 1-day view,2,actions:onsite_conversion.lead_grouped,7000,1.285714,9000,75.000000,150.00,110,1.222222
+2026-11-16,2026-11-22,Leads - Implants consult,Implants - Advantage+ audience,Carousel - prices,active,7-day click or 1-day view,,,2500,1.200000,3000,,50.00,30,1.000000
+2026-11-16,2026-11-22,Leads - Whitening offer,Whitening - retarget site visitors,Image - whitening offer,active,7-day click or 1-day view,4,actions:offsite_conversion.fb_pixel_lead,1000,3.200000,3200,25.000000,100.00,45,1.406250
+2026-11-16,2026-11-22,Leads - Whitening offer,Whitening - lookalike 1%,Image - whitening offer,active,7-day click or 1-day view,,,3500,1.142857,4000,,70.00,20,0.500000
+2026-11-16,2026-11-22,Leads - Whitening offer,Whitening - lookalike 1%,Reel - dentist explains,active,7-day click or 1-day view,,,2600,1.153846,3000,,50.00,15,0.500000
+2026-11-16,2026-11-22,Traffic - Blog,Blog - broad,Link - 5 signs you need a checkup,active,7-day click or 1-day view,310,actions:link_click,15000,1.333333,20000,0.193548,60.00,310,1.550000
+2026-11-23,2026-11-29,Leads - Implants consult,Implants - 35-65 - 10km,Video - patient story,active,7-day click or 1-day view,4,actions:onsite_conversion.lead_grouped,4000,1.500000,6000,31.250000,125.00,92,1.533333
+2026-11-23,2026-11-29,Leads - Implants consult,Implants - 35-65 - 10km,Image - before after,active,7-day click or 1-day view,1,actions:onsite_conversion.lead_grouped,3500,1.428571,5000,75.000000,75.00,20,0.400000
+2026-11-23,2026-11-29,Leads - Implants consult,Implants - Advantage+ audience,Video - patient story,active,7-day click or 1-day view,2,actions:onsite_conversion.lead_grouped,7000,1.285714,9000,75.000000,150.00,110,1.222222
+2026-11-23,2026-11-29,Leads - Implants consult,Implants - Advantage+ audience,Carousel - prices,active,7-day click or 1-day view,,,2500,1.200000,3000,,50.00,30,1.000000
+2026-11-23,2026-11-29,Leads - Whitening offer,Whitening - retarget site visitors,Image - whitening offer,active,7-day click or 1-day view,2,actions:offsite_conversion.fb_pixel_lead,900,3.666667,3300,50.000000,100.00,35,1.060606
+2026-11-23,2026-11-29,Leads - Whitening offer,Whitening - lookalike 1%,Image - whitening offer,active,7-day click or 1-day view,,,3500,1.142857,4000,,70.00,20,0.500000
+2026-11-23,2026-11-29,Leads - Whitening offer,Whitening - lookalike 1%,Reel - dentist explains,active,7-day click or 1-day view,,,2600,1.153846,3000,,50.00,15,0.500000
+2026-11-23,2026-11-29,Traffic - Blog,Blog - broad,Link - 5 signs you need a checkup,active,7-day click or 1-day view,290,actions:link_click,15000,1.333333,20000,0.206897,60.00,290,1.450000
+2026-11-30,2026-12-06,Leads - Implants consult,Implants - 35-65 - 10km,Video - patient story,active,7-day click or 1-day view,4,actions:onsite_conversion.lead_grouped,4000,1.500000,6000,31.250000,125.00,93,1.550000
+2026-11-30,2026-12-06,Leads - Implants consult,Implants - 35-65 - 10km,Image - before after,active,7-day click or 1-day view,2,actions:onsite_conversion.lead_grouped,3500,1.428571,5000,37.500000,75.00,20,0.400000
+2026-11-30,2026-12-06,Leads - Implants consult,Implants - Advantage+ audience,Video - patient story,active,7-day click or 1-day view,3,actions:onsite_conversion.lead_grouped,7000,1.285714,9000,50.000000,150.00,110,1.222222
+2026-11-30,2026-12-06,Leads - Implants consult,Implants - Advantage+ audience,Carousel - prices,active,7-day click or 1-day view,,,2500,1.200000,3000,,50.00,30,1.000000
+2026-11-30,2026-12-06,Leads - Whitening offer,Whitening - retarget site visitors,Image - whitening offer,active,7-day click or 1-day view,1,actions:offsite_conversion.fb_pixel_lead,850,4.000000,3400,100.000000,100.00,25,0.735294
+2026-11-30,2026-12-06,Leads - Whitening offer,Whitening - lookalike 1%,Image - whitening offer,active,7-day click or 1-day view,,,3500,1.142857,4000,,70.00,20,0.500000
+2026-11-30,2026-12-06,Leads - Whitening offer,Whitening - lookalike 1%,Reel - dentist explains,active,7-day click or 1-day view,,,2600,1.153846,3000,,50.00,15,0.500000
+2026-11-30,2026-12-06,Traffic - Blog,Blog - broad,Link - 5 signs you need a checkup,active,7-day click or 1-day view,300,actions:link_click,15000,1.333333,20000,0.200000,60.00,300,1.500000

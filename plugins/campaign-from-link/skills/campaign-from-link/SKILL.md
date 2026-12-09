@@ -18,7 +18,9 @@ import file. Nothing reaches the user until the script passes.
 
 Don't ask questions first. The link is the brief. Fetch the page they gave you, then the pages that matter for
 ads: services or products, prices, locations or service area, about, contact, and any offer page. Eight pages is
-usually enough. Write down, from the site only:
+usually enough; the sitemap (`/sitemap.xml`) shows which pages exist. You need the site's own words, so if
+your fetch tool only returns a summary, ask it for the page text word for word, or download the page with code.
+Write down, from the site only:
 
 - what they sell, as the customer would search for it, one line per service or product line;
 - where they work (city, radius, country) and the language of the site;
@@ -30,6 +32,10 @@ If the site can't be fetched (blocked, a login page, a single-page app with no t
 paste the main page's text. Never fill gaps with guesses about their prices, awards or reviews: an ad that
 promises something the site doesn't is a complaint waiting to happen.
 
+**One-page sites.** If everything is on one page (the navigation only jumps to `#` sections), plan 2 or 3 ad
+groups, all landing on that page, and leave sitelinks out: Google often disapproves sitelinks that don't lead to
+distinct pages. Say in the answer that a page per service would let each ad group land somewhere that matches it.
+
 ## 2. Plan the campaign
 
 - **Ad groups:** one per service or intent someone would search for separately, usually 3 to 6. "Emergency
@@ -38,11 +44,15 @@ promises something the site doesn't is a complaint waiting to happen.
   portland"). Mostly phrase match, with exact match for the two or three money searches. Use broad match only
   when the account already has conversion tracking and smart bidding; on a new campaign it spends on everything
   near the topic. No keyword in two ad groups. No brand keywords here: brand searches belong in their own
-  campaign so they don't flatter this one's numbers.
+  campaign so they don't flatter this one's numbers. No other company's brand (Google, ChatGPT, a competitor) as
+  a keyword: those searches are people looking for that company.
 - **Negatives:** a starter list for this business at campaign level: jobs and careers, salary, training and
   courses, free, DIY and how-to when they sell the service rather than the parts, and anything the site makes
   clear they don't do. Phrase match.
-- **Locations and language:** from the site. Locations go in the summary for the user to set in Editor.
+- **Locations and language:** from the site. Languages are codes (`en`, `da`, `de`). Locations go in the
+  summary for the user to set in Editor.
+- **Size it to the budget.** Each ad group needs a few clicks a day to learn. If the budget buys about 10 clicks a
+  day, that is 2 or 3 ad groups, not 6; the script warns when the split is too thin.
 
 ## 3. Write the ads
 
@@ -55,6 +65,9 @@ One responsive search ad per ad group:
   how it works, what to do now.
 - **Paths:** two words from the landing page's topic, up to 15 characters each, no spaces.
 - Every claim comes from the site. No "best" or "number 1" unless the site shows the award or review behind it.
+  Leave other companies' trademarks out of the ads (partner badges included); Google restricts them.
+- Headlines are shown in any order, so a stat or case that needs its story ("116 machines, 0 errors") doesn't
+  work as a headline. Put it in a description with the context.
 - Google rejects "!" in headlines, more than one "!" in a description, repeated punctuation and words in capitals
   for emphasis. The script catches these, but write them right the first time.
 
@@ -65,16 +78,17 @@ Add 4 to 6 **sitelinks** (text up to 25, two description lines up to 35, each to
 
 - **Bidding:** a new campaign has no conversion history, so start with Maximize clicks and a max CPC cap (or
   Manual CPC). Say when to switch: Maximize conversions once the campaign records about 15 or more conversions a
-  month, Target CPA once that is steady. Check that conversion tracking exists before anything else.
+  month, Target CPA once that is steady. Check that conversion tracking exists before anything else. The cap
+  can't travel in the import file, so the summary tells the user to set it in the campaign's bidding settings.
 - **Budget:** fill in `budget_math` with a lead goal, a conversion rate (3 to 10 percent for local services,
-  1 to 3 for online shops) and a cost-per-click range for this industry and place. The script turns that into a
+  2 to 5 for B2B services and consulting, 1 to 3 for online shops) and a cost-per-click range for this industry and place. The script turns that into a
   daily budget range and a cost per lead. Those click prices are your estimate from experience, not Google's
   Keyword Planner, and the summary says so. Set `budget_daily` inside the range and explain why in
   `budget_reasoning`.
 
 ## 5. Write the draft and run the checks
 
-Write the campaign as JSON in this shape (the full worked example is in the repository's tests, `harbor-dental.json`):
+Write the campaign as JSON in this shape (a full worked example is in `examples/harbor-dental.json` next to this file):
 
 ```json
 {
@@ -147,7 +161,9 @@ fix the ones that matter.
 
 Lead with one sentence: the campaign you built, for which services and where, and the daily budget. Then show the
 summary (ad groups, keywords, the ads with headline 1 pinned, negatives, assets, budget and bidding with the
-arithmetic), and attach `campaign.csv`.
+arithmetic), and attach `campaign.csv`. Answer in the user's language. Ads and keywords are in the language of
+the site's customers; the summary file's headings are in English, so retell it in the user's language when they
+differ.
 
 How to use the file, in these words or close to them:
 

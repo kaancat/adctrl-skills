@@ -148,7 +148,7 @@ def check(draft):
     positives = []
     group_names = set()
     for gi, g in enumerate(groups):
-        gw = "ad_groups[%d]" % gi
+        gw = "ad_groups[%d] (%s)" % (gi, norm(g.get("name")) or "unnamed")
         name = norm(g.get("name"))
         if not name:
             c.error(gw + ".name", "missing")
@@ -269,6 +269,25 @@ def check(draft):
             c.text(sw + ".description1", d1, "sitelink_desc", "sitelink description")
             c.text(sw + ".description2", d2, "sitelink_desc", "sitelink description")
         check_url(sw + ".final_url", s.get("final_url"))
+    page = lambda u: norm(u).split("#")[0].rstrip("/")
+    g_pages = {page(g.get("final_url")) for g in groups if g.get("final_url")}
+    if len(groups) > 1 and len(g_pages) == 1:
+        c.warn("ad_groups", "every ad group lands on the same page; on a one-page site use 2 or 3 ad groups, "
+                            "and link to deeper pages if the site has them")
+    l_pages = [page(s.get("final_url")) for s in links if s.get("final_url")]
+    if len(l_pages) > 1 and len(set(l_pages)) == 1:
+        c.warn("sitelinks", "all sitelinks go to the same page (only # sections differ); Google often disapproves "
+                            "sitelinks without distinct pages, so leave them out on a one-page site")
+
+    cpcs = [float(x) for x in ((draft.get("budget_math") or {}).get("cpc_low"),
+                               (draft.get("budget_math") or {}).get("cpc_high")) if x]
+    avg_cpc = sum(cpcs) / len(cpcs) if cpcs else (float(camp.get("max_cpc") or 0) or None)
+    if budget and avg_cpc and groups:
+        clicks = budget / avg_cpc
+        if clicks < 3 * len(groups):
+            c.warn("ad_groups", "the budget buys about %.0f clicks a day across %d ad groups; with under ~3 a day "
+                                "per group they learn slowly, so merge into fewer" % (clicks, len(groups)))
+
     callouts = draft.get("callouts") or []
     if len(callouts) < 4:
         c.warn("callouts", "%d callouts; 4 or more is usual" % len(callouts))
@@ -432,8 +451,13 @@ def summary(draft, strategy, math, warnings):
             L.append("- Callout: %s" % norm(t))
     if warnings:
         L += ["", "## Worth a look", ""] + ["- %s" % w for w in warnings]
-    L += ["", "## Before you turn it on", "",
-          "- Set the locations and check the language in Google Ads Editor.",
+    L += ["", "## Before you turn it on", ""]
+    if strategy == "Maximize clicks" and camp.get("max_cpc"):
+        L.append("- In the campaign's bidding settings, set the maximum CPC bid limit to %s. The import file "
+                 "can't carry it, and without it Maximize clicks has no cap." % money(float(camp["max_cpc"]), cur))
+    L += ["- Set the locations, with the location option \"Presence: people in or regularly in your locations\", "
+          "and check the language in Google Ads Editor.",
+          "- If Editor asks whether the campaign contains EU political advertising, answer no.",
           "- Make sure conversion tracking records your leads or sales; without it, no bidding strategy can learn.",
           "- Keyword volumes and click prices here are estimates from the website, not Google's Keyword Planner."]
     return "\n".join(L) + "\n"

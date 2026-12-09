@@ -67,6 +67,11 @@ class CleanDraft(unittest.TestCase):
                                  "sitelink": 4, "callout": 5})
         self.assertEqual(len(rows), 38)
 
+    def test_shipped_example_matches_fixture(self):
+        with open(os.path.join(HERE, "..", "..", "plugins", "campaign-from-link", "skills", "campaign-from-link",
+                               "examples", "harbor-dental.json"), encoding="utf-8") as f:
+            self.assertEqual(json.load(f), DRAFT)
+
     def test_budget_math(self):
         m = campaign.budget_math(DRAFT)
         self.assertEqual(m["clicks_per_month"], 250)
@@ -103,6 +108,28 @@ class CleanDraft(unittest.TestCase):
                               "--summary", out_md])
         self.assertEqual(code, 0)
         self.assertTrue(os.path.getsize(out_csv) > 1000 and os.path.getsize(out_md) > 1000)
+
+    def test_one_page_site_and_thin_budget_warn(self):
+        d = copy.deepcopy(DRAFT)
+        for g in d["ad_groups"]:
+            g["final_url"] = "https://www.harbordental.example/"
+        for i, sl in enumerate(d["sitelinks"]):
+            sl["final_url"] = "https://www.harbordental.example/#s%d" % i
+        d["campaign"]["budget_daily"] = 20
+        c = campaign.check(d)[0]
+        self.assertEqual(c.errors, [])
+        joined = " ".join(c.warnings)
+        self.assertIn("same page", joined)
+        self.assertIn("sitelinks go to the same page", joined)
+        self.assertIn("clicks a day across 3 ad groups", joined)
+        self.assertEqual(campaign.check(DRAFT)[0].warnings, [])
+
+    def test_summary_carries_cpc_cap(self):
+        c, _, strategy = campaign.check(DRAFT)
+        text = campaign.summary(DRAFT, strategy, campaign.budget_math(DRAFT), c.warnings)
+        self.assertIn("maximum CPC bid limit to USD 6.50", text)
+        self.assertIn("ad_groups[0] (Emergency dentist)", " ".join(errors(dict(DRAFT, ad_groups=[dict(
+            DRAFT["ad_groups"][0], keywords=[{"text": "[x]", "match": "exact"}])]))))
 
 
 class Rejections(unittest.TestCase):

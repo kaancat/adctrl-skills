@@ -6,6 +6,7 @@ inside your AI. MIT licence.
 
 | Skill                                                                         | What it does                                                                                                                                                                                      |
 | ----------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| [campaign-from-link](plugins/campaign-from-link/skills/campaign-from-link/SKILL.md) | Paste a website and get a complete Google Ads Search campaign: ad groups, keywords, ads held to Google's limits, negatives, sitelinks and a budget, as a Google Ads Editor file. [Guide](https://adctrl.ai/skills/campaign-from-link/) |
 | [search-term-leak](plugins/search-term-leak/skills/search-term-leak/SKILL.md) | Finds the spend on searches that never convert and drafts negative keywords checked against your own keywords, brand and converting searches. [Guide](https://adctrl.ai/skills/search-term-leak/) |
 
 ## Install
@@ -29,7 +30,7 @@ and upload it under Customize, then Skills, then Upload a skill. Keep it zipped.
 
 ## Use
 
-Ask in plain words, for example "find the leak in my Google Ads search terms". Without a connection the skill asks
+Ask in plain words, for example "build a Google Ads campaign for https://yoursite.com" or "find the leak in my Google Ads search terms". Without a connection the skill asks
 for an export and tells you exactly which columns to switch on. With
 [AdCtrl](https://adctrl.ai/?utm_source=github&utm_medium=readme&utm_campaign=adctrl-skills) connected it reads the
 live account itself, and changes are only made after you approve them in the chat.
@@ -38,5 +39,5 @@ live account itself, and changes are only made after you approve them in the cha
 
 - `.claude-plugin/marketplace.json`: the marketplace. Each plugin lives in `plugins/<name>/`, with its skill in
   `skills/<name>/SKILL.md`.
-- `tests/`: `python3 -m unittest discover -s tests/search-term-leak`. The fixtures are made-up example data.
+- `tests/`: `python3 -m unittest discover -s tests/<skill>` for each skill. The fixtures are made-up example data.
 - `scripts/package.mjs`: builds `dist/<skill>.zip` for the release.

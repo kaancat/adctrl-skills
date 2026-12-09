@@ -1,0 +1,355 @@
+{
+  "business": {
+    "name": "Harbor Dental",
+    "url": "https://www.harbordental.example",
+    "summary": "Family dental clinic in Portland, Maine. Check-ups, emergency appointments the same day, implants and Invisalign. Evening hours twice a week, most insurance accepted, free implant consultation."
+  },
+  "campaign": {
+    "name": "Search | Harbor Dental | Portland",
+    "budget_daily": 55,
+    "currency": "USD",
+    "bid_strategy": "Maximize clicks",
+    "max_cpc": 6.5,
+    "languages": [
+      "en"
+    ],
+    "locations": [
+      "Portland, Maine, United States (20 mile radius)"
+    ],
+    "budget_reasoning": "Emergency and implant searches cost the most, so the budget sits near the top of the estimated range to keep the clinic visible all day.",
+    "bidding_reasoning": "A new campaign has no conversion history, so Maximize clicks with a 6.50 cap buys traffic without overpaying. Switch to Maximize conversions once the campaign records 15 or more leads a month."
+  },
+  "budget_math": {
+    "leads_per_month": 20,
+    "conversion_rate": 0.08,
+    "cpc_low": 4,
+    "cpc_high": 7
+  },
+  "ad_groups": [
+    {
+      "name": "Emergency dentist",
+      "final_url": "https://www.harbordental.example/emergency",
+      "max_cpc": 7,
+      "why": "Same-day emergency appointments are the clinic's strongest offer and the most urgent searches.",
+      "keywords": [
+        {
+          "text": "emergency dentist portland",
+          "match": "phrase"
+        },
+        {
+          "text": "emergency dentist",
+          "match": "phrase"
+        },
+        {
+          "text": "same day dentist portland",
+          "match": "phrase"
+        },
+        {
+          "text": "urgent dental care portland",
+          "match": "phrase"
+        },
+        {
+          "text": "toothache dentist near me",
+          "match": "phrase"
+        },
+        {
+          "text": "emergency dentist portland maine",
+          "match": "exact"
+        }
+      ],
+      "ads": [
+        {
+          "headlines": [
+            {
+              "text": "Harbor Dental Portland",
+              "pin": 1
+            },
+            {
+              "text": "Emergency Dentist Today"
+            },
+            {
+              "text": "Same-Day Appointments"
+            },
+            {
+              "text": "Toothache? Call Us Now"
+            },
+            {
+              "text": "Open Late Tue and Thu"
+            },
+            {
+              "text": "Most Insurance Accepted"
+            },
+            {
+              "text": "Broken Tooth Repaired Fast"
+            },
+            {
+              "text": "Family Dentist Since 1998"
+            },
+            {
+              "text": "Gentle Emergency Care"
+            },
+            {
+              "text": "Book Online in 2 Minutes"
+            },
+            {
+              "text": "Downtown Portland Clinic"
+            },
+            {
+              "text": "Pain Relief the Same Day"
+            },
+            {
+              "text": "Walk-Ins Welcome"
+            },
+            {
+              "text": "Kids and Adults Seen"
+            },
+            {
+              "text": "Call for a Slot Today"
+            }
+          ],
+          "descriptions": [
+            "Toothache or broken tooth? We keep same-day slots for emergencies. Call or book online.",
+            "Family clinic in downtown Portland. Most insurance accepted, evening hours twice a week.",
+            "Gentle, fast pain relief from dentists who have looked after Portland families since 1998.",
+            "Book online in two minutes and we confirm your emergency appointment by text."
+          ],
+          "path1": "emergency",
+          "path2": "today"
+        }
+      ]
+    },
+    {
+      "name": "Dental implants",
+      "final_url": "https://www.harbordental.example/implants",
+      "why": "Implants are the highest-value treatment and the clinic offers a free consultation.",
+      "keywords": [
+        {
+          "text": "dental implants portland",
+          "match": "phrase"
+        },
+        {
+          "text": "tooth implant cost portland",
+          "match": "phrase"
+        },
+        {
+          "text": "implant dentist portland",
+          "match": "phrase"
+        },
+        {
+          "text": "single tooth implant",
+          "match": "phrase"
+        },
+        {
+          "text": "dental implants portland maine",
+          "match": "exact"
+        }
+      ],
+      "ads": [
+        {
+          "headlines": [
+            {
+              "text": "Harbor Dental Portland",
+              "pin": 1
+            },
+            {
+              "text": "Dental Implants in Portland"
+            },
+            {
+              "text": "Free Implant Consultation"
+            },
+            {
+              "text": "Natural-Looking Implants"
+            },
+            {
+              "text": "Replace a Missing Tooth"
+            },
+            {
+              "text": "3D Scan Before Treatment"
+            },
+            {
+              "text": "Payment Plans Available"
+            },
+            {
+              "text": "Experienced Implant Team"
+            },
+            {
+              "text": "Book Your Free Consult"
+            },
+            {
+              "text": "Single and Full-Arch"
+            },
+            {
+              "text": "Clear Prices Up Front"
+            },
+            {
+              "text": "Family Dentist Since 1998"
+            },
+            {
+              "text": "Downtown Portland Clinic"
+            },
+            {
+              "text": "Evening Appointments"
+            },
+            {
+              "text": "See Your Plan in One Visit"
+            }
+          ],
+          "descriptions": [
+            "Missing a tooth? Book a free implant consultation with a 3D scan and a clear price.",
+            "Natural-looking implants placed and restored in one clinic. Payment plans available.",
+            "From a single tooth to a full arch, planned by a team that places implants every week.",
+            "Evening appointments twice a week in downtown Portland. Book your free consult online."
+          ],
+          "path1": "implants",
+          "path2": "free-consult"
+        }
+      ]
+    },
+    {
+      "name": "Invisalign",
+      "final_url": "https://www.harbordental.example/invisalign",
+      "why": "Invisalign is listed with prices on the site and draws adults who compare clinics.",
+      "keywords": [
+        {
+          "text": "invisalign portland",
+          "match": "phrase"
+        },
+        {
+          "text": "clear aligners portland",
+          "match": "phrase"
+        },
+        {
+          "text": "invisalign cost portland",
+          "match": "phrase"
+        },
+        {
+          "text": "invisible braces adults",
+          "match": "phrase"
+        }
+      ],
+      "ads": [
+        {
+          "headlines": [
+            {
+              "text": "Harbor Dental Portland",
+              "pin": 1
+            },
+            {
+              "text": "Invisalign in Portland"
+            },
+            {
+              "text": "Clear Aligners for Adults"
+            },
+            {
+              "text": "Free Smile Scan"
+            },
+            {
+              "text": "See Your New Smile First"
+            },
+            {
+              "text": "Monthly Payment Plans"
+            },
+            {
+              "text": "No Metal Braces"
+            },
+            {
+              "text": "Check-Ins Every 6 Weeks"
+            },
+            {
+              "text": "Book a Free Scan Online"
+            },
+            {
+              "text": "Family Dentist Since 1998"
+            },
+            {
+              "text": "Downtown Portland Clinic"
+            },
+            {
+              "text": "Evening Appointments"
+            },
+            {
+              "text": "Straighter Teeth, Quietly"
+            },
+            {
+              "text": "Clear Prices Up Front"
+            },
+            {
+              "text": "Most Insurance Accepted"
+            }
+          ],
+          "descriptions": [
+            "Straighten your teeth without metal braces. Start with a free 3D smile scan.",
+            "See a preview of your new smile before you commit. Monthly payment plans available.",
+            "Clear aligners fitted and checked by our Portland team, with evening appointments.",
+            "Book a free smile scan online and get a clear price for your Invisalign treatment."
+          ],
+          "path1": "invisalign",
+          "path2": "free-scan"
+        }
+      ]
+    }
+  ],
+  "negatives": [
+    {
+      "text": "jobs",
+      "match": "phrase"
+    },
+    {
+      "text": "salary",
+      "match": "phrase"
+    },
+    {
+      "text": "school",
+      "match": "phrase"
+    },
+    {
+      "text": "free clinic",
+      "match": "phrase"
+    },
+    {
+      "text": "diy",
+      "match": "phrase"
+    },
+    {
+      "text": "dental assistant",
+      "match": "phrase"
+    },
+    {
+      "text": "veterinary",
+      "match": "phrase"
+    }
+  ],
+  "sitelinks": [
+    {
+      "text": "Emergency Appointments",
+      "description1": "Same-day slots for toothache",
+      "description2": "Call or book online",
+      "final_url": "https://www.harbordental.example/emergency"
+    },
+    {
+      "text": "Free Implant Consult",
+      "description1": "3D scan and a clear price",
+      "description2": "Payment plans available",
+      "final_url": "https://www.harbordental.example/implants"
+    },
+    {
+      "text": "Invisalign Prices",
+      "description1": "Free smile scan to start",
+      "description2": "Monthly plans available",
+      "final_url": "https://www.harbordental.example/invisalign"
+    },
+    {
+      "text": "Insurance We Accept",
+      "description1": "Most major plans accepted",
+      "description2": "Check yours in a minute",
+      "final_url": "https://www.harbordental.example/insurance"
+    }
+  ],
+  "callouts": [
+    "Same-Day Emergencies",
+    "Open Late Tue and Thu",
+    "Most Insurance Accepted",
+    "Free Implant Consult",
+    "Since 1998"
+  ]
+}

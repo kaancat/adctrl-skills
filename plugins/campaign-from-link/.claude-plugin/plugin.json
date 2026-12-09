@@ -1,0 +1,19 @@
+{
+  "name": "campaign-from-link",
+  "version": "1.0.0",
+  "description": "Builds a complete Google Ads Search campaign from one website link: ad groups, keywords, responsive search ads within Google's limits, negatives, sitelinks, callouts and a budget plan, as a Google Ads Editor import file.",
+  "author": {
+    "name": "AdCtrl",
+    "url": "https://adctrl.ai"
+  },
+  "homepage": "https://adctrl.ai/skills/campaign-from-link/",
+  "repository": "https://github.com/kaancat/adctrl-skills",
+  "license": "MIT",
+  "keywords": [
+    "google-ads",
+    "campaign",
+    "responsive-search-ads",
+    "keywords",
+    "ppc"
+  ]
+}

@@ -7,6 +7,11 @@
   },
   "plugins": [
     {
+      "name": "campaign-from-link",
+      "source": "./plugins/campaign-from-link",
+      "description": "Builds a complete Google Ads Search campaign from one website link: ad groups, keywords, responsive search ads within Google's limits, negatives, sitelinks, callouts and a budget plan, as a Google Ads Editor import file."
+    },
+    {
       "name": "search-term-leak",
       "source": "./plugins/search-term-leak",
       "description": "Finds Google Ads spend on searches that never convert and drafts negative keywords checked against your own keywords, brand and converting searches."

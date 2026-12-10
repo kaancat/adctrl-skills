@@ -7,6 +7,11 @@
   },
   "plugins": [
     {
+      "name": "competitor-ads",
+      "source": "./plugins/competitor-ads",
+      "description": "Finds a competitor's longest-running Facebook and Instagram ads in Meta's Ad Library, explains why each one sells, and writes your own version of the top three for your business. With AdCtrl it builds them in your Meta account, paused."
+    },
+    {
       "name": "campaign-from-link",
       "source": "./plugins/campaign-from-link",
       "description": "Builds a complete Google Ads Search campaign from one website link: ad groups, keywords, responsive search ads within Google's limits, negatives, sitelinks, callouts and a budget plan, as a Google Ads Editor import file."

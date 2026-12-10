@@ -1,0 +1,128 @@
+{
+  "as_of": "2026-12-10",
+  "competitor": {
+    "name": "Wick & Co",
+    "library_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=ALL&media_type=all&search_type=keyword_unordered&q=Wick%20%26%20Co",
+    "website": "https://wickandco.example"
+  },
+  "library_ads": [
+    {
+      "id": "100000000000001",
+      "started": "2026-03-02",
+      "versions": 5,
+      "format": "video",
+      "platforms": ["facebook", "instagram"],
+      "primary_text": "Close your eyes. Fig leaf, cedar and a little smoke. This is what our studio smells like every morning.",
+      "headline": "Fig & Cedar, hand-poured",
+      "description": "Free shipping over $50",
+      "cta": "Shop now",
+      "landing": "https://wickandco.example/products/fig-cedar"
+    },
+    {
+      "id": "100000000000002",
+      "started": "2026-03-19",
+      "versions": 2,
+      "format": "carousel",
+      "platforms": ["facebook", "instagram"],
+      "primary_text": "The gift they will actually use. Five scents, all under $30, wrapped and ready to send.",
+      "headline": "Gifts under $30",
+      "cta": "Shop now",
+      "landing": "https://wickandco.example/collections/gifts"
+    },
+    {
+      "id": "100000000000003",
+      "started": "2026-04-07",
+      "versions": 1,
+      "format": "image",
+      "platforms": ["instagram"],
+      "primary_text": "\"I have bought eleven of these and my house has never smelled better.\" Sarah, verified buyer",
+      "headline": "Rated 4.9 by 3,000 customers",
+      "cta": "Shop now",
+      "landing": "https://wickandco.example/products/bestsellers"
+    },
+    {
+      "id": "100000000000004",
+      "started": "2026-11-28",
+      "versions": 3,
+      "format": "image",
+      "platforms": ["facebook", "instagram"],
+      "primary_text": "Black Friday: 30% off everything until Monday.",
+      "headline": "30% off sitewide",
+      "cta": "Shop now",
+      "landing": "https://wickandco.example/sale"
+    },
+    {
+      "id": "100000000000005",
+      "started": "2026-12-06",
+      "versions": 1,
+      "format": "video",
+      "platforms": ["instagram"],
+      "primary_text": "New: Winter Pine. Limited run.",
+      "headline": "Winter Pine is here",
+      "cta": "Shop now",
+      "landing": "https://wickandco.example/products/winter-pine"
+    }
+  ],
+  "analysis": {
+    "100000000000001": {
+      "offer": "One named candle at full price, with free shipping over $50 as the nudge to add a second.",
+      "angle": "The smell, described so you can almost smell it, instead of the jar.",
+      "first_line": "\"Close your eyes\" is an instruction: it makes the viewer imagine before they judge.",
+      "format": "A slow video of the flame and the studio carries a smell better than a photo; five versions say they keep testing cuts of it."
+    },
+    "100000000000002": {
+      "offer": "A price ceiling (under $30) that answers the gift buyer's first question.",
+      "angle": "Gifting: the buyer is not the person who will use it.",
+      "first_line": "Names the worry (a gift that ends up in a drawer) and settles it in seven words.",
+      "format": "A carousel lets each scent have its own card, so the buyer picks one."
+    },
+    "100000000000003": {
+      "offer": "The bestsellers page, no discount.",
+      "angle": "Proof from a customer instead of the brand talking about itself.",
+      "first_line": "Opens on a customer's quote, with a number in it (eleven candles).",
+      "format": "A plain product photo with the review over it, on Instagram only."
+    }
+  },
+  "business": {
+    "name": "Northlight Candles",
+    "url": "https://northlightcandles.example",
+    "summary": "Soy candles poured in Portland, $24 to $38, free shipping over $45, 4.8 stars from 1,200 reviews."
+  },
+  "campaign": {
+    "name": "Sales | Northlight | Competitor-inspired",
+    "objective": "sales",
+    "daily_budget": 30,
+    "currency": "USD",
+    "countries": ["US"]
+  },
+  "my_ads": [
+    {
+      "based_on": "100000000000001",
+      "name": "Smell-first video",
+      "primary_text": "Strike the match. Sea salt, driftwood and a cold morning on the coast. Poured by hand in Portland.",
+      "headline": "Sea Salt & Driftwood, $32",
+      "description": "Free shipping over $45",
+      "cta": "Shop now",
+      "link": "https://northlightcandles.example/products/sea-salt-driftwood",
+      "creative": "Your own 10-second vertical clip: the match, the first flame, then the jar on a windowsill."
+    },
+    {
+      "based_on": "100000000000002",
+      "name": "Gifts under $30 carousel",
+      "primary_text": "Stuck on what to give? Four candles under $30, boxed and gift-wrapped for free.",
+      "headline": "Candle gifts under $30",
+      "cta": "Shop now",
+      "link": "https://northlightcandles.example/collections/gifts",
+      "creative": "Your own product photos, one per card: the four candles under $30, each with its price."
+    },
+    {
+      "based_on": "100000000000003",
+      "name": "Customer review photo",
+      "primary_text": "\"Third one this year. The whole flat smells like a cabin.\" Maya, one of 1,200 reviews at 4.8 stars.",
+      "headline": "4.8 stars from 1,200 reviews",
+      "cta": "Shop now",
+      "link": "https://northlightcandles.example/collections/bestsellers",
+      "creative": "Your best-selling candle on a plain background, with Maya's review set over it in your own font."
+    }
+  ]
+}

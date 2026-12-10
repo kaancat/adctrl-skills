@@ -1,0 +1,19 @@
+{
+  "name": "competitor-ads",
+  "version": "1.0.0",
+  "description": "Finds a competitor's longest-running Facebook and Instagram ads in Meta's Ad Library, explains why each one sells, and writes your own version of the top three for your business. With AdCtrl it builds them in your Meta account, paused.",
+  "author": {
+    "name": "AdCtrl",
+    "url": "https://adctrl.ai"
+  },
+  "homepage": "https://adctrl.ai/skills/competitor-ads/",
+  "repository": "https://github.com/kaancat/adctrl-skills",
+  "license": "MIT",
+  "keywords": [
+    "meta-ads",
+    "facebook-ad-library",
+    "competitor-ads",
+    "ad-copy",
+    "instagram-ads"
+  ]
+}

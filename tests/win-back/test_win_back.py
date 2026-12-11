@@ -245,6 +245,7 @@ class Outputs(unittest.TestCase):
         self.assertIn("889 left", brief)
         self.assertIn("starts empty and fills from the day you make it", brief)
         self.assertIn("only adds people", brief)
+        self.assertIn("`/packages`", brief)
         self.assertIn("USD 10.00 a day", brief)
 
     def test_brief_says_at_least_without_funnel(self):

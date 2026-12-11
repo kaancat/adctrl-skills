@@ -56,8 +56,8 @@ PRICE_WORDS = re.compile(
     r"pakke|priser|preise|prix|precios)",
     re.I,
 )
-# Ad text that tells someone they were tracked. Meta's ad standards don't allow ads that assert or
-# imply personal attributes, and it puts people off; say what you offer instead.
+# Ad text that tells someone they were tracked. Meta says ads that make assumptions about people can
+# feel intrusive and should focus on the product instead; it puts people off. Say what you offer.
 WATCHED = re.compile(
     r"\b(you|you've|you have|you were)\s+(just\s+|recently\s+)?(visited|viewed|looked at|checked out|"
     r"browsed|saw|left|abandoned|were (on|looking at))\b|\bwe (saw|noticed|see) (you|that you)\b|"
@@ -77,6 +77,12 @@ def norm(text):
 def domain(url):
     host = (urlparse(norm(url)).hostname or "").lower()
     return host[4:] if host.startswith("www.") else host
+
+
+def short(url):
+    """The part of an address Meta's guide suggests typing in Ads Manager: the path, e.g. /packages."""
+    u = urlparse(norm(url))
+    return u.path.rstrip("/") or norm(url)
 
 
 def cta_code(value):
@@ -270,7 +276,7 @@ def check(draft):
     for key in ("exclude", "exclusions", "exclude_url", "exclude_urls"):
         if aud.get(key):
             c.error("audience.%s" % key, "this rule only includes people; it can't leave out people who booked. "
-                    "To keep them out, exclude a second audience (e.g. thank-you page visitors) in the ad set in Ads Manager")
+                    "Say so, and if the user builds it in Ads Manager, they can add an Exclude rule there for the thank-you page")
     name = norm(aud.get("name")) or "Win-back | %s | %dd" % (page["path"] if page else "price page", days)
     if len(name) > 128:
         c.error("audience.name", "keep the name under 128 characters")
@@ -305,8 +311,8 @@ def check(draft):
     for field in ("primary_text", "headline", "description"):
         m = WATCHED.search(norm(ad.get(field)))
         if m:
-            c.error("ad.%s" % field, "%r tells people they were tracked; Meta doesn't allow ads that imply what it knows "
-                    "about someone, and it puts people off. Speak to what they were deciding, not what they did" % m.group(0))
+            c.error("ad.%s" % field, "%r tells people they were tracked, which feels intrusive (Meta asks ads to focus on "
+                    "the product, not assumptions about people). Speak to what they were deciding, not what they did" % m.group(0))
     link = norm(ad.get("link"))
     if not link.startswith(("http://", "https://")):
         c.error("ad.link", "link must be a page on the user's website (https://...)")
@@ -357,8 +363,8 @@ def write_brief(draft, page, plan):
         "- Everyone who opens a page whose address contains %s." % " or ".join("`%s`" % u for u in aud["url_contains"]),
         "- Each person stays on it for %d days after their last visit." % aud["retention_days"],
         "- It starts empty and fills from the day you make it. People who looked before that are not on it.",
-        "- The rule only adds people. People who already booked can be on it too, so the ad has to read well for them,"
-        " or exclude a second audience of your thank-you page visitors in the ad set.",
+        "- The rule only adds people. People who already booked can be on it too, so the ad has to read well for them."
+        " In Ads Manager you can add an Exclude rule for your thank-you page.",
         "",
         "## The ad",
         "",
@@ -375,8 +381,9 @@ def write_brief(draft, page, plan):
         "## Build it in Meta Ads Manager",
         "",
         "1. Audiences, Create audience, Custom audience, Website. Pick your pixel, choose people who visited specific"
-        " web pages, set URL contains %s and retention %d days. Name it **%s**." % (
-            " or ".join(aud["url_contains"]), aud["retention_days"], aud["name"]),
+        " web pages and type %s (Meta advises the shortest part that identifies the page, since people may load it"
+        " without https or www). Retention %d days. Optional: Exclude people who visited your thank-you page."
+        " Name it **%s**." % (" or ".join("`%s`" % short(u) for u in aud["url_contains"]), aud["retention_days"], aud["name"]),
         "2. Create a campaign: **%s**, objective %s." % (camp["name"], (camp["objective"] or "").replace("OUTCOME_", "").title()),
         "3. One ad set: **%s**. Audience: only %s, in %s, %s %.2f a day." % (
             aset["name"], aud["name"], ", ".join(aset["countries"]), aset["currency"], aset["daily_budget"]),

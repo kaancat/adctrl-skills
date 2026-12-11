@@ -21,11 +21,12 @@ Tell the user these, in your own words, before you build anything:
 - **The list fills from today.** A Meta website custom audience starts filling from the day it is made; it does not
   add people who visited before. Last month's visitors are the reason to do this, not the people the ad will reach.
 - **It needs the Meta pixel on the site.** No pixel, no list. Check Events Manager (or ask) before anything else.
-- **The rule is "URL contains".** It adds everyone who opens a page whose address contains the text you give (for
-  example `https://yoursite.com/packages`). Use the page's own address, never the homepage, which would match the
-  whole site.
-- **It only adds people.** The rule can't leave out people who already booked. Write the ad so it reads fine for
-  them too, or, if the site has a thank-you page, exclude a second audience of its visitors in the ad set.
+- **The rule is "URL contains".** It adds everyone who opens a page whose address contains the text you give.
+  AdCtrl takes the full address (`https://yoursite.com/packages`); in Ads Manager, Meta advises typing the shortest
+  part that identifies the page (`/packages`), since people may load it without https or www. Never the homepage,
+  which would match the whole site.
+- **It only adds people.** The rule AdCtrl builds can't leave out people who already booked. Write the ad so it
+  reads fine for them too. In Ads Manager the user can add an Exclude rule for their thank-you page.
 - **People stay on it for 1 to 180 days.** 30 days suits most decisions; a wedding or a kitchen can take longer.
 
 ## 1. Get the numbers
@@ -73,8 +74,9 @@ answers what they were deciding, not who they are.
   (dates filling up, a season, the package most people open), and an easy next step.
   Example: "Still looking for your photographer? Our 2027 dates are filling up."
 - **Never say they were watched.** "You looked at our prices", "we noticed you visited", "still thinking about our
-  packages?" all tell the person they were tracked. Meta doesn't allow ads that assert or imply what it knows about
-  someone, and people don't like it. The script rejects them.
+  packages?" all tell the person they were tracked, and that feels intrusive. Meta's ad standards make the same
+  point: ads that make assumptions about people can feel intrusive and should focus on the product. The script
+  rejects these lines.
 - **Headline**: up to 40 characters. **Description**: optional, up to 30.
 - **Call to action**: one Meta offers (Book now, Contact us, Get quote, Learn more, Send message…).
 - **Link**: a page on the user's site, usually the contact or booking page, not back to the prices.

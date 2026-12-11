@@ -1,0 +1,50 @@
+{
+  "as_of": "2026-12-11",
+  "business": {
+    "name": "Harbour Light Weddings",
+    "url": "https://harbourlight.example",
+    "summary": "Wedding photographer. Three packages: Elopement $1,900, Full Day $3,400, Weekend $4,800."
+  },
+  "analytics": {
+    "days": 30,
+    "enquiry_event": "generate_lead",
+    "enquiries": 14
+  },
+  "pages": [
+    { "path": "/", "title": "Harbour Light Weddings", "users": 2310 },
+    {
+      "path": "/packages/",
+      "title": "Packages and prices",
+      "users": 900,
+      "enquiries_after": 11
+    },
+    { "path": "/portfolio/", "title": "Portfolio", "users": 1240 },
+    { "path": "/about/", "title": "About me", "users": 410 },
+    { "path": "/faq/", "title": "FAQ", "users": 260 },
+    { "path": "/contact/", "title": "Check your date", "users": 120 }
+  ],
+  "page": "/packages/",
+  "audience": {
+    "name": "Win-back | /packages/ | 30d",
+    "pixel_on_site": true,
+    "url_contains": ["https://harbourlight.example/packages"],
+    "retention_days": 30,
+    "prefill": false
+  },
+  "campaign": {
+    "name": "Harbour Light | Win-back | Packages",
+    "objective": "leads",
+    "daily_budget": 10,
+    "currency": "USD",
+    "countries": ["US"]
+  },
+  "ad": {
+    "name": "2027 dates filling",
+    "primary_text": "Still looking for your photographer? Our 2027 dates are filling up. Check yours in a minute.",
+    "headline": "Is your 2027 date still free?",
+    "description": "Full Day from $3,400",
+    "cta": "Book now",
+    "link": "https://harbourlight.example/contact/",
+    "creative": "Your best photo from last summer: the couple at golden hour on the pier, cropped 4:5."
+  }
+}

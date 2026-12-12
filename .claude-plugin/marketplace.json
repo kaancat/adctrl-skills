@@ -7,6 +7,11 @@
   },
   "plugins": [
     {
+      "name": "sales-drop",
+      "source": "./plugins/sales-drop",
+      "description": "Finds out why your sales dropped: compares last week with the week before in Google Analytics by channel, finds the Google Ads campaign that lost the orders, reads the change history for those days with budget edits first, and proposes the fix. With AdCtrl it reads everything live and changes a budget only after you approve it."
+    },
+    {
       "name": "win-back",
       "source": "./plugins/win-back",
       "description": "Finds the page where people look at your prices and leave (from Google Analytics), builds a Meta website audience of everyone who opens it, writes an ad that picks up where they left off, and aims a small campaign at only them. With AdCtrl it reads GA4 live and builds it in your Meta account, paused."

@@ -1,0 +1,74 @@
+{
+  "as_of": "2026-12-08",
+  "business": {
+    "name": "Wick & Ember",
+    "url": "https://wickandember.example",
+    "summary": "Hand-poured candles sold online, mostly through Google search ads and Instagram",
+    "currency": "USD"
+  },
+  "periods": {
+    "before": { "start": "2026-11-23", "end": "2026-11-29" },
+    "after": { "start": "2026-11-30", "end": "2026-12-06" }
+  },
+  "analytics": {
+    "source": "Traffic acquisition, Session default channel group, key event purchase",
+    "metric": "orders",
+    "channels": [
+      { "channel": "Organic Search", "before": 52, "after": 52 },
+      { "channel": "Organic Social", "before": 38, "after": 38 },
+      { "channel": "Paid Search", "before": 84, "after": 24 },
+      { "channel": "Direct", "before": 20, "after": 20 },
+      { "channel": "Email", "before": 6, "after": 6 }
+    ]
+  },
+  "google_ads": {
+    "campaigns": [
+      {
+        "name": "Search | Candles",
+        "before": { "conversions": 78, "cost": 418.4 },
+        "after": { "conversions": 21, "cost": 128.6 },
+        "daily_budget": 6,
+        "status_reasons": ["Limited by budget"],
+        "budget_lost_is": 0.84
+      },
+      {
+        "name": "Shopping | Gift sets",
+        "before": { "conversions": 6, "cost": 61.2 },
+        "after": { "conversions": 6, "cost": 59.9 },
+        "daily_budget": 10
+      }
+    ]
+  },
+  "changes": [
+    {
+      "time": "2026-12-01 16:12:08",
+      "campaign": "Search | Candles",
+      "resource_type": "CAMPAIGN_BUDGET",
+      "operation": "UPDATE",
+      "changed_fields": ["amount_micros"],
+      "client_type": "GOOGLE_ADS_MOBILE_APP",
+      "from_page": {
+        "user": "owner@wickandember.example",
+        "before": 60,
+        "after": 6
+      }
+    },
+    {
+      "time": "2026-11-27 10:03:41",
+      "campaign": "Search | Candles",
+      "resource_type": "AD_GROUP_CRITERION",
+      "operation": "CREATE",
+      "changed_fields": ["keyword.text", "keyword.match_type"],
+      "client_type": "GOOGLE_ADS_WEB_CLIENT"
+    },
+    {
+      "time": "2026-11-25 09:20:15",
+      "campaign": "Shopping | Gift sets",
+      "resource_type": "AD_GROUP_AD",
+      "operation": "UPDATE",
+      "changed_fields": ["status"],
+      "client_type": "GOOGLE_ADS_WEB_CLIENT"
+    }
+  ],
+  "fix": { "campaign": "Search | Candles", "daily_budget": 60 }
+}

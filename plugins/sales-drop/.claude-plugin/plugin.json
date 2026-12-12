@@ -1,0 +1,19 @@
+{
+  "name": "sales-drop",
+  "version": "1.0.0",
+  "description": "Finds out why your sales dropped: compares last week with the week before in Google Analytics by channel, finds the Google Ads campaign that lost the orders, reads the change history for those days with budget edits first, and proposes the fix. With AdCtrl it reads everything live and changes a budget only after you approve it.",
+  "author": {
+    "name": "AdCtrl",
+    "url": "https://adctrl.ai"
+  },
+  "homepage": "https://adctrl.ai/skills/sales-drop/",
+  "repository": "https://github.com/kaancat/adctrl-skills",
+  "license": "MIT",
+  "keywords": [
+    "google-ads",
+    "change-history",
+    "google-analytics",
+    "limited-by-budget",
+    "sales-drop"
+  ]
+}

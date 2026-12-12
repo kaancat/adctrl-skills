@@ -76,7 +76,7 @@ before, the amount after) goes under `"from_page"`. The script rejects `user`, `
 
 ## 4. Budgets first
 
-A budget cut is the most common edit behind an overnight drop, and the easiest to undo. The script puts budget edits
+A budget cut is quick to spot in the numbers and quick to put back, so check it first. The script puts budget edits
 on that campaign first, then status and bidding changes, then the rest. Check what it shows:
 
 - the campaign spent about $60 a day before, and its budget is now $6;
